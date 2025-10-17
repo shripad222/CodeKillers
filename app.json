@@ -1,11 +1,12 @@
 {
   "expo": {
-    "name": "mobapp",
-    "slug": "mobapp",
+    "name": "BloodConnect",
+  "slug": "blood-donation-",
+    "owner": "pain3000",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "mobapp",
+  "scheme": "bloodconnect",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
@@ -22,7 +23,10 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+  "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION", "POST_NOTIFICATIONS"],
+      "googleServicesFile": "./google-services.json",
+      "package": "com.pain3000.bloodconnect"
     },
     "web": {
       "bundler": "metro",
@@ -30,10 +34,17 @@
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router"
+            "expo-router",
+      "expo-notifications"
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "API_BASE_URL": "http://191.168.1.94:3000",
+      "eas": {
+        "projectId": "4c18a688-0641-4de2-9270-9a45c45ea9f5"
+      }
     }
   }
 }
